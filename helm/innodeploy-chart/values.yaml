@@ -7,6 +7,9 @@ image:
 
 service:
   type: ClusterIP
+  port: 80
+
+container:
   port: 3000
 
 ingress:
@@ -26,5 +29,6 @@ ingress:
 
 autoscaling:
   enabled: false
+
 serviceAccount:
   create: false
